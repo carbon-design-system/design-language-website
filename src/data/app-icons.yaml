@@ -14691,3 +14691,53 @@
     - apps
     - circle
     - dot
+- name: VaultPremiumPackageForZOS
+  friendly_name: IBM® Vault® Premium Package for z/OS®
+  category: Stroke style
+  aliases:
+    - Vault Premium Package for z/OS
+    - key
+    - secure
+    - zSecure
+    - security
+    - shield
+- name: ZMultiFactorAuthentication
+  friendly_name: IBM Z® Multi-Factor Authentication
+  category: Stroke style
+  aliases:
+    - Z Multi-Factor Authentication
+    - MFA
+    - user
+    - zSecure
+    - shield
+    - security
+- name: ZSecureAccess
+  friendly_name: IBM® zSecure Access
+  category: Stroke style
+  aliases:
+    - zSecure Access
+    - lock
+    - permissions
+    - shield
+    - zSecure
+    - security
+- name: ZSecureCompliance
+  friendly_name: IBM® zSecure Compliance
+  category: Stroke style
+  aliases:
+    - zSecure Compliance
+    - check
+    - shield
+    - zSecure
+    - checkmark
+    - security
+- name: ZSecureDetection
+  friendly_name: IBM® zSecure Detection
+  category: Stroke style
+  aliases:
+    - zSecure Detection
+    - radar
+    - shield
+    - zSecure
+    - detection
+    - security
